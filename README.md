@@ -17,7 +17,7 @@ LabVIEW 2024
 
 ### Running the custom device
 
-- [VeriStand 2024 or later](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html)
+- [VeriStand 2024 to VeriStand 2026](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html) (VeriStand 2024-2026 is built on .NET Framework)
 - [Data Sharing Framework Custom Device Plugins](https://github.com/ni/niveristand-data-sharing-framework-custom-device-plugins/releases)
 
 ### Developing or building from source 
