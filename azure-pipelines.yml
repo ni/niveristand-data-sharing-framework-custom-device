@@ -130,4 +130,4 @@ stages:
     debugBuild: 'no'
     buildOutputLocation: 'Built'
     archiveLocation: '\\nirvana\Measurements\VeriStandAddons\netcore\data_sharing_framework_CD'
-    repoName: 'niveristand-data-sharing-framework-custom-device'
+    repoName: 'data_sharing_framework_CD'
