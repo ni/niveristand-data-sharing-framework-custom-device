@@ -120,6 +120,9 @@ stages:
         buildOperation: 'ExecuteBuildSpec'
         target: 'My Computer'
         buildSpec: 'Configuration(Linux) Release'
+        copyDependencies:
+          - source: 'Custom Device/Linux_x64'
+            destination: 'Custom Device/Linux_x64'
 
 
     releaseVersion: '27.0.0'
@@ -127,4 +130,4 @@ stages:
     debugBuild: 'no'
     buildOutputLocation: 'Built'
     archiveLocation: '\\nirvana\Measurements\VeriStandAddons\netcore\data_sharing_framework_CD'
-    repoName: 'niveristand-data-sharing-framework-custom-device'
+    repoName: 'data_sharing_framework_CD'
